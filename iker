@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Oficial | Compra Segura</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+    }
+
+    header {
+      background: #000;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .price {
+      font-size: 30px;
+      color: #27ae60;
+      margin: 15px 0;
+    }
+
+    .buy-btn {
+      background: #000;
+      color: white;
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .buy-btn:hover {
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .product {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Tienda Oficial</h1>
+  <p>Envío internacional • Garantía incluida</p>
+</header>
+
+<div class="container">
+  <div class="product">
+    <img src="https://via.placeholder.com/500" alt="Producto">
+
+    <div>
+      <h2>Nombre del Producto</h2>
+
+      <p>
+        Producto exclusivo, alta calidad y gran demanda.
+        Ideal para uso diario.
+      </p>
+
+      <div class="price">$69.99</div>
+
+      <!-- PEDIDO POR WHATSAPP -->
+      <a class="buy-btn"
+         href="https://wa.me/1234567890?text=Hola,%20quiero%20comprar%20el%20producto%20Nombre%20del%20Producto"
+         target="_blank">
+         Comprar ahora
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 - Tienda independiente.  
+  Producto enviado por proveedor logístico externo.
+</footer>
+
+</body>
+</html>
